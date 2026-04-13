@@ -1,0 +1,18 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+    cmd = "go build -o ./tmp/worker ./cmd/worker"
+    bin = "tmp/worker"
+    include_ext = ["go", "yaml", "yml", ".env"]
+    delay = 1000
+    send_interrupt = true
+    log = "worker_build.log"
+
+[color]
+    main = "magenta"
+    watcher = "cyan"
+    build = "yellow"
+    runner = "green"
+[log]
+    time = true

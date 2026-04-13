@@ -1,0 +1,289 @@
+{"level":"warn","time":"2026-04-08T09:30:11Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:30:12Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:30:12Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:34:09Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:34:09Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:34:09Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:38:12Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:38:12Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:38:12Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-08T09:38:31Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=fSKDpHmfMktTyxne"}
+{"level":"warn","time":"2026-04-08T09:39:31Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:39:31Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:39:31Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:39:38Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:39:38Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:39:38Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:39:51Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:39:51Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:39:51Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:41:55Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:41:56Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:41:56Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:42:00Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:42:00Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:42:00Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:42:19Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:42:19Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:42:19Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:42:57Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:42:57Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:42:57Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:43:01Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:43:01Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:43:01Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:44:09Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:44:09Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:44:09Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:44:37Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:44:37Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:44:37Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:45:08Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:45:08Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:45:08Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:47:15Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:47:15Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:47:15Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:49:49Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:49:49Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:49:49Z","message":"🍻Success connect to redis"}
+{"level":"warn","time":"2026-04-08T09:52:31Z","message":"Error loading .env file"}
+{"level":"info","time":"2026-04-08T09:52:31Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T09:52:31Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-08T10:12:57Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-08T10:12:57Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T10:12:57Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-08T10:20:29Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-08T10:20:29Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T10:20:29Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-08T10:27:52Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-08T10:27:52Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T10:27:52Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-08T10:28:13Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-08T10:28:13Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T10:28:13Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-08T10:30:02Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-08T10:30:03Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T10:30:03Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-08T10:32:38Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-08T10:32:38Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T10:32:38Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-08T10:32:58Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-08T10:32:58Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T10:32:58Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-08T10:33:18Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-08T10:33:18Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-08T10:33:18Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-08T10:33:38Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=NiacCs4vlDkDTiD7"}
+{"level":"info","time":"2026-04-09T03:09:59Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:09:59Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:09:59Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:10:10Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=Vg2wZfFjd9m_ROJW"}
+{"level":"info","time":"2026-04-09T03:11:21Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=Wjqb_XY6F9w6qjTX"}
+{"level":"info","time":"2026-04-09T03:12:12Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:12:12Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:12:12Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:12:32Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:12:32Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:12:32Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:12:54Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=Yn-oytIBzt_bGACv"}
+{"level":"info","time":"2026-04-09T03:14:33Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:14:33Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:14:33Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:14:36Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:14:36Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:14:36Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:15:14Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:15:14Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:15:14Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:15:33Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=A4Xh_hM-EaCFJ13D"}
+{"level":"info","time":"2026-04-09T03:16:43Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:16:43Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:16:43Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:19:13Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=cv_2GQg42Pm0vCGQ"}
+{"level":"info","time":"2026-04-09T03:20:46Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:20:46Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:20:46Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:21:58Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=jdVbe2X92XC-4U0I"}
+{"level":"info","time":"2026-04-09T03:22:19Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:22:19Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:22:19Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:22:46Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=7XViqJg3YCDfzerB"}
+{"level":"info","time":"2026-04-09T03:23:59Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:23:59Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:23:59Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:24:00Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:24:00Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:24:00Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:24:06Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:24:06Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:24:06Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:27:41Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:27:42Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:27:42Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:27:42Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:28:33Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:28:33Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:28:33Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:29:52Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:29:52Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:29:52Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:32:04Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:32:04Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:32:04Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:33:33Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=u2C2qdebmSXcHXBd"}
+{"level":"info","time":"2026-04-09T03:51:56Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:51:56Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:51:56Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T03:58:22Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T03:58:22Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T03:58:22Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T04:08:20Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T04:08:20Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T04:08:20Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T04:08:34Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T04:08:34Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T04:08:34Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T04:08:56Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T04:08:56Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T04:08:56Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T04:09:42Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T04:09:42Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T04:09:42Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T04:15:57Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=1BEbVf7FqlhGhzGR"}
+{"level":"info","time":"2026-04-09T06:08:14Z","message":"Reset Link: http://acb.com/view-to-reset-pasword?code=Opyx6b1nEI_2s3Cf"}
+{"level":"info","time":"2026-04-09T06:16:49Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T06:16:49Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T06:16:49Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T06:31:39Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T06:31:39Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T06:31:39Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T06:51:44Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T06:51:44Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T06:51:44Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T06:51:55Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T06:51:55Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T06:51:55Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:08:53Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:08:53Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:08:53Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:09:06Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:09:06Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:09:06Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:09:28Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:09:28Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:09:28Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:09:37Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:09:37Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:09:37Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:09:49Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:09:49Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:09:49Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:09:55Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:09:55Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:09:55Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:10:29Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:10:29Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:10:29Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:10:42Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:10:42Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:10:42Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:10:51Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:10:51Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:10:51Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:10:57Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:10:57Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:10:57Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:21:43Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:21:43Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:21:43Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:29:25Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:29:25Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:29:25Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:29:33Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:29:33Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:29:33Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:30:49Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:30:49Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:30:49Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:30:56Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:30:56Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:30:56Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:31:02Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:31:02Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:31:02Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:31:21Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:31:21Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:31:21Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:31:37Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:31:37Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:31:37Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:31:40Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:31:40Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:31:40Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:31:56Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:31:57Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:31:57Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:32:20Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:32:20Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:32:20Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:32:28Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:32:28Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:32:28Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:32:30Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:32:30Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:32:30Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:32:40Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:32:40Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:32:40Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:32:50Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:32:50Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:32:50Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:32:59Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:32:59Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:32:59Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:33:40Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:33:40Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:33:40Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:33:45Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:33:45Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:33:45Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:35:13Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:35:13Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:35:13Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:35:15Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:35:15Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:35:15Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:35:27Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:35:27Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:35:27Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:36:32Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:36:32Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:36:32Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:36:35Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:36:35Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:36:35Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:37:09Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:37:09Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:37:09Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T07:37:19Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T07:37:19Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T07:37:19Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T08:06:43Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T08:06:43Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T08:06:43Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T08:06:56Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T08:06:56Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T08:06:56Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T08:23:39Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T08:23:39Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T08:23:39Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T08:26:00Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T08:27:16Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T08:27:16Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T08:27:16Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T08:27:17Z","message":"✅ Loading worker success"}
+{"level":"info","time":"2026-04-09T08:32:10Z","message":"✅ Loading success"}
+{"level":"info","time":"2026-04-09T08:32:10Z","message":"🍻Connection Database Success"}
+{"level":"info","time":"2026-04-09T08:32:10Z","message":"🍻Success connect to redis"}
+{"level":"info","time":"2026-04-09T08:32:12Z","message":"✅ Loading worker success"}
